@@ -75,7 +75,7 @@ dev_dependencies:
     sdk: flutter
   # flutter_native_splash: ^2.2.17
   # flutter_launcher_icons: ^0.14.3
-  json_serializable: ^6.14.1
+  json_serializable: ^6.15.2
   # Flutter 3.38 pins meta 1.17.0
   meta: any
   meykuless_lint_rules:
